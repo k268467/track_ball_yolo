@@ -1,1 +1,3 @@
-# track_ball_yolo
+# UltralyticsのYOLOを使ったラグビーボールの追跡
+ultralyticsにはtrackモードという追跡モードがある。これはYOLOの検出器と追跡アルゴリズムを組み合わせてオブジェクトを追跡、固有のIDを割り振ることができる。
+追跡アルゴリズムには、**BoT_SORT**、**ByteTrack**を含め、６種種類ある。オブジェクト検出に利用するYOLOモデルにはZubairら[[1]](https://arxiv.org/abs/2104.10916)が提供するデータセットでファインチューニングされたYOLO26をベースとしたカスタムモデルを使用する。
